@@ -1,0 +1,24 @@
+body{
+  margin:0;
+  overflow:hidden;
+  background:#fff;
+  font-family:Arial;
+}
+
+#ui{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:#ffffffdd;
+  padding:10px;
+  border-radius:8px;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+  margin:3px;
+  padding:6px 10px;
+  cursor:pointer;
+}
+
+input{ display:none; }
